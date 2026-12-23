@@ -13,6 +13,9 @@ Venho de operações comerciais e financeiras B2B (câmbio e comércio exterior)
 - Gera gráfico da série histórica com médias móveis (matplotlib)
 - Exporta os dados tratados em CSV
 
+## Resultado
+![Dólar PTAX — últimos 12 meses](cambio_ptax.svg)
+
 ## Como rodar
 ```bash
 pip install -r requirements.txt
